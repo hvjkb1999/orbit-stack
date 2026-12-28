@@ -75,4 +75,4 @@ vendor/         剪映草稿库 pyJianYingDraft（见下）
 
 ## 第三方代码
 
-`vendor/pyJianYingDraft` 来自 [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft)（Apache 2.0），采用 [harveyzhang/jianying-editor-skill](https://github.com/harveyzhang/jianying-editor-skill) v1.9.0 里适配过新版剪映的版本。许可证和改动说明保留在 `vendor/` 里。
+`vendor/pyJianYingDraft` 来自 [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft)（Apache 2.0），采用 [harveyzhang/jianying-editor-skill](https://github.com/harveyzhang/jianying-editor-skill) v1.9.0 里适配过新版剪映的版本。后者的改动部分为 MIT 许可。两份许可证和改动说明都保留在 `vendor/` 里。
